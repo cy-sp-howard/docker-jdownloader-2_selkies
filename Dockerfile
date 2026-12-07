@@ -37,5 +37,5 @@ VOLUME ["/output"]
 
 LABEL org.opencontainers.image.title="jdownloader-2_selkies" \
       org.opencontainers.image.version="0.0.1" \
-      org.opencontainers.image.source="https://github.com/example/billing-api" \
-      maintainer="devops@example.com"
+      org.opencontainers.image.source="https://github.com/cy-sp-howard/docker-jdownloader-2_selkies" \
+      maintainer="cy-sp-howard"
