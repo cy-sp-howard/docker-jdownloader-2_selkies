@@ -3,7 +3,7 @@ FROM lscr.io/linuxserver/chrome
 ARG JDOWNLOADER_URL=https://installer.jdownloader.org/JDownloader.jar
 
 # title
-ENV TITLE=JD2 \
+ENV TITLE="JDownloader 2" \
     MYJDOWNLOADER_EMAIL= \
     MYJDOWNLOADER_PASSWORD= \
     MYJDOWNLOADER_DEVICE_NAME= \
